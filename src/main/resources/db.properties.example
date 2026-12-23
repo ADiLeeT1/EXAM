@@ -1,0 +1,6 @@
+# Скопируйте этот файл в db.properties и впишите свои данные FreeDB.
+db.mode=auto
+db.url=jdbc:mysql://sql.freedb.tech:3306/ИМЯ_БАЗЫ?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&connectTimeout=8000
+db.user=ПОЛЬЗОВАТЕЛЬ
+db.password=ПАРОЛЬ
+db.local.file=freelance-local.db
